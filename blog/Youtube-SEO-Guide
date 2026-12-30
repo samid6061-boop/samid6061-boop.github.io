@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube SEO Guide: From Setup to Analytics | Sami Uddin</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%8D%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<meta name="description" content="A map of my YouTube SEO guides: channel setup, Shorts, titles, checklists and analytics, with real data from my own sports channel.">
+<meta name="keywords" content="youtube seo guide, youtube seo for beginners, youtube shorts seo, youtube channel seo, youtube analytics">
+<link rel="canonical" href="https://samid6061-boop.github.io/blog/youtube-seo-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The YouTube SEO Guide: From Setup to Analytics">
+<meta property="og:description" content="A map of my YouTube SEO posts, from channel setup to Shorts to analytics, with real data from my own channel.">
+<meta property="og:url" content="https://samid6061-boop.github.io/blog/youtube-seo-guide.html">
+<meta property="og:site_name" content="Sami Uddin">
+<meta property="og:image" content="https://samid6061-boop.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://samid6061-boop.github.io/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The YouTube SEO guide: from setup to analytics, with my own data",
+  "description": "A map of my YouTube SEO guides: channel setup, Shorts, titles, checklists and analytics, with real data from my own sports channel.",
+  "image": "https://samid6061-boop.github.io/og-image.png",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Sami Uddin",
+    "url": "https://samid6061-boop.github.io/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Sami Uddin",
+    "url": "https://samid6061-boop.github.io/"
+  },
+  "datePublished": "2026-12-10",
+  "mainEntityOfPage": "https://samid6061-boop.github.io/blog/youtube-seo-guide.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where should I start with YouTube SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Set your channel up once, which takes about an hour, then run a short checklist on every upload. The channel setup checklist and the per-upload checklist in this guide cover both."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is YouTube SEO different for Shorts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Shorts are found mostly in the Shorts feed, where how long people watch matters more than the title. Titles, descriptions and captions still help search and help YouTube understand the topic."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I tell whether YouTube SEO is working?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open YouTube Analytics and look at where views come from, how much of each video people watch, and how many subscribers each video brings. Check after about 28 days, and be careful about reading too much into one video or one month."
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --paper:#0f1116; --paper-raised:#171a21; --ink:#eeeee8; --ink-soft:#a7a8a3;
+  --rule:#2b2f38; --mark:#f5d90a; --mark-ink:#1a1a12; --green:#5fd98d; --coral:#ff7a6e;
+  --radius:10px; --serif:'Fraunces','Georgia',serif; --sans:'Inter',system-ui,sans-serif; --maxw:720px;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){ --paper:#f7f5f0; --paper-raised:#ffffff; --ink:#181818; --ink-soft:#5c5c56; --rule:#ddd8cc; --mark-ink:#1a1a12; }
+}
+:root[data-theme="light"]{ --paper:#f7f5f0; --paper-raised:#ffffff; --ink:#181818; --ink-soft:#5c5c56; --rule:#ddd8cc; --mark-ink:#1a1a12; }
+*{box-sizing:border-box;}
+body{ margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); line-height:1.6; -webkit-font-smoothing:antialiased; }
+a{ color:var(--link); }
+.wrap{ max-width:var(--maxw); margin:0 auto; padding:0 24px; }
+header.site{ position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter:blur(8px); border-bottom:1px solid var(--rule); }
+.nav{ display:flex; align-items:center; justify-content:space-between; padding:16px 24px; max-width:1080px; margin:0 auto; }
+.nav .mark-logo{ font-family:var(--serif); font-weight:600; font-size:1.15rem; text-decoration:none; color:var(--ink); }
+.nav .mark-logo span{ color:var(--mark); }
+.nav ul{ list-style:none; display:flex; gap:28px; margin:0; padding:0; }
+.nav ul a{ text-decoration:none; font-size:.93rem; color:var(--ink-soft); }
+.nav ul a:hover{ color:var(--ink); }
+@media (max-width:640px){ .nav ul{ display:none; } }
+article{ padding:56px 0 40px; }
+.byline{ color:var(--ink-soft); font-size:.85rem; margin:0 0 14px; }
+h1.title{ font-family:var(--serif); font-weight:500; font-size:clamp(1.75rem,3.8vw,2.4rem); line-height:1.18; margin:0 0 20px; }
+.lede{ font-size:1.1rem; color:var(--ink-soft); margin:0 0 36px; }
+article h2{ font-family:var(--serif); font-weight:500; font-size:1.35rem; margin:40px 0 14px; }
+article p{ margin:0 0 18px; color:var(--ink); }
+article ul, article ol{ margin:0 0 18px; padding-left:22px; color:var(--ink); }
+article li{ margin-bottom:8px; }
+article strong{ color:var(--ink); }
+.step{ background:var(--paper-raised); border:1px solid var(--rule); border-radius:var(--radius); padding:20px 22px; margin:0 0 14px; }
+.step h3{ margin:0 0 8px; font-size:1.02rem; font-family:var(--serif); font-weight:500; }
+.step h3 span{ color:var(--link); margin-right:8px; }
+.step p{ margin:0; color:var(--ink-soft); font-size:.94rem; }
+.callout{ background:var(--paper-raised); border:1px solid var(--rule); border-left:3px solid var(--mark); border-radius:var(--radius); padding:20px; margin:24px 0; }
+.callout p{ margin:0; color:var(--ink); font-size:.95rem; }
+.faq-item{ margin-bottom:22px; }
+.faq-item h3{ margin:0 0 8px; font-size:1.05rem; }
+.faq-item p{ margin:0; color:var(--ink-soft); }
+.related{ margin-top:36px; padding-top:22px; border-top:1px solid var(--rule); font-size:.92rem; color:var(--ink-soft); }
+.related a{ display:block; margin-top:6px; }
+.author-box{ background:var(--paper-raised); border:1px solid var(--rule); border-radius:var(--radius); padding:22px; margin-top:36px; }
+.author-box p{ margin:0; font-size:.92rem; color:var(--ink-soft); }
+.back-link{ display:inline-block; margin-top:30px; color:var(--ink-soft); text-decoration:none; font-size:.9rem; }
+.back-link:hover{ color:var(--ink); }
+footer.site-footer{ padding:28px 0 40px; text-align:center; color:var(--ink-soft); font-size:.82rem; border-top:1px solid var(--rule); }
+footer.site-footer a{ text-decoration:underline; }
+:root{ --link:#f5d90a; }
+@media (prefers-color-scheme: light){ :root:not([data-theme="dark"]){ --link:#7a5f00; } }
+:root[data-theme="light"]{ --link:#7a5f00; }
+
+.example{ background:var(--paper-raised); border:1px dashed var(--rule); border-radius:var(--radius); padding:16px 18px; margin:0 0 18px; font-size:.92rem; color:var(--ink-soft); }
+.example b{ color:var(--ink); }
+.where{ display:inline-block; font-size:.78rem; color:var(--ink-soft); border:1px solid var(--rule); border-radius:20px; padding:2px 10px; margin:0 0 8px; }
+.step p + p{ margin-top:10px; }
+.tick{ list-style:none; padding-left:0; background:var(--paper-raised); border:1px solid var(--rule); border-radius:var(--radius); padding:18px 20px 8px; }
+.tick li{ position:relative; padding-left:28px; margin-bottom:12px; }
+.tick li::before{ content:"\2610"; position:absolute; left:0; color:var(--link); }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <nav class="nav">
+    <a href="../" class="mark-logo">Sami<span>.</span>Uddin</a>
+    <ul>
+      <li><a href="../#services">Services</a></li>
+      <li><a href="../#work">Work</a></li>
+      <li><a href="./">Blog</a></li>
+      <li><a href="../#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="wrap">
+<article>
+  <p class="byline">Sami Uddin · Updated December 2026 · 3 min read</p>
+  <h1 class="title">The YouTube SEO guide: from setup to analytics, with my own data</h1>
+  <p class="lede">I run a sports Shorts channel, and I've written up what I've learned about YouTube SEO as a series of posts. This page is the map. Start at the top if you're new, or jump to the stage you're on.</p>
+
+  <h2>Start here</h2>
+  <p>If you're new, do these two in order: set the channel up once, then run a short checklist on every upload.</p>
+  <ol>
+    <li><a href="./youtube-channel-seo-setup-checklist.html"><strong>How to do YouTube channel SEO: a step-by-step setup checklist</strong></a><br><span style="color:var(--ink-soft);font-size:.93rem;">The one-time setup. About an hour, with where to find each setting in YouTube Studio.</span></li>
+    <li><a href="./youtube-seo-checklist.html"><strong>YouTube SEO checklist: 20 steps to tick off before you publish</strong></a><br><span style="color:var(--ink-soft);font-size:.93rem;">The per-upload version: title, thumbnail, description, chapters and captions.</span></li>
+  </ol>
+
+  <h2>1. Set up your channel</h2>
+  <ul>
+    <li><a href="./youtube-channel-seo-setup-checklist.html"><strong>Channel SEO setup checklist</strong></a><br><span style="color:var(--ink-soft);font-size:.93rem;">Name, @handle, About section, trailer, playlists, banner and links.</span></li>
+    <li><a href="./urdu-seo-roman-urdu-or-english-keywords.html"><strong>Urdu SEO: Urdu, Roman Urdu or English?</strong></a><br><span style="color:var(--ink-soft);font-size:.93rem;">How to test which script your audience actually searches in, using free tools.</span></li>
+  </ul>
+
+  <h2>2. Understand Shorts</h2>
+  <p>Shorts are found in a different place from long videos, and the advice changes with it.</p>
+  <ul>
+    <li><a href="./youtube-seo-for-shorts.html"><strong>YouTube SEO for Shorts</strong></a><br><span style="color:var(--ink-soft);font-size:.93rem;">Why the feed comes first, and what metadata still does.</span></li>
+    <li><a href="./youtube-shorts-titles-real-examples.html"><strong>What four real Shorts titles taught me about timing</strong></a><br><span style="color:var(--ink-soft);font-size:.93rem;">Real titles with views and posting times, and what they suggest about timing.</span></li>
+    <li><a href="./sports-shorts-graphics-posters-to-tables.html"><strong>From match posters to ranked tables</strong></a><br><span style="color:var(--ink-soft);font-size:.93rem;">How my graphics changed, and what I check before publishing.</span></li>
+  </ul>
+
+  <h2>3. Publish well</h2>
+  <ul>
+    <li><a href="./live-event-youtube-shorts-checklist.html"><strong>Publishing a live-event Short in 20 minutes</strong></a><br><span style="color:var(--ink-soft);font-size:.93rem;">A 15-step checklist for the time-pressured window during a live event.</span></li>
+    <li><a href="./cover-live-matches-youtube-shorts.html"><strong>How I cover live matches with one laptop and AI</strong></a><br><span style="color:var(--ink-soft);font-size:.93rem;">The tools, the match-day routine, and the mistakes I fixed.</span></li>
+    <li><a href="../shorts-title-checker.html"><strong>Free tool: Shorts title checker</strong></a><br><span style="color:var(--ink-soft);font-size:.93rem;">Check a title before you post it.</span></li>
+  </ul>
+
+  <h2>4. Learn from your own data</h2>
+  <ul>
+    <li><a href="./shorts-analytics-79-videos-3-hits.html"><strong>I analyzed 79 Shorts in 28 days</strong></a><br><span style="color:var(--ink-soft);font-size:.93rem;">Three videos earned 64% of my views. What they had in common, and what the data can't prove.</span></li>
+  </ul>
+  <div class="callout">
+    <p><strong>The short version of what my data showed:</strong> on my news-driven channel, a handful of videos did almost all the work, older videos barely got views, and the biggest hits covered something with a real consequence, with a specific number in the title. That is one channel over 28 days, so treat it as a lead to test, not a rule.</p>
+  </div>
+
+  <h2>5. Get help</h2>
+  <ul>
+    <li><a href="./hire-youtube-seo-expert.html"><strong>How to hire a YouTube SEO expert: 7 checks before you pay</strong></a><br><span style="color:var(--ink-soft);font-size:.93rem;">What an expert does, what it costs, and the red flags.</span></li>
+  </ul>
+  <p>If you'd rather have your channel set up or audited for you, see <a href="../#creative-work">my YouTube services</a>.</p>
+
+  <h2>How this guide is made</h2>
+  <p>I run The Pavilion Report, a sports channel, and the numbers in these posts come from my own YouTube Studio exports where I say so. I label what is data, what is my view, and what is general advice. The method is on the <a href="../how-i-research.html">How I research</a> page.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq-item">
+    <h3>Where should I start with YouTube SEO?</h3>
+    <p>Set your channel up once, which takes about an hour, then run a short checklist on every upload. The channel setup checklist and the per-upload checklist in this guide cover both.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Is YouTube SEO different for Shorts?</h3>
+    <p>Yes. Shorts are found mostly in the Shorts feed, where how long people watch matters more than the title. Titles, descriptions and captions still help search and help YouTube understand the topic.</p>
+  </div>
+  <div class="faq-item">
+    <h3>How do I tell whether YouTube SEO is working?</h3>
+    <p>Open YouTube Analytics and look at where views come from, how much of each video people watch, and how many subscribers each video brings. Check after about 28 days, and be careful about reading too much into one video or one month.</p>
+  </div>
+
+  <div class="related">
+    Keep reading:
+    <a href="./youtube-channel-seo-setup-checklist.html">How to do YouTube channel SEO: a step-by-step setup checklist →</a>
+    <a href="./shorts-analytics-79-videos-3-hits.html">I analyzed 79 Shorts in 28 days →</a>
+    <a href="./hire-youtube-seo-expert.html">How to hire a YouTube SEO expert: 7 checks before you pay →</a>
+  </div>
+
+  <div class="author-box">
+    <p>Written by <a href="../#about">Sami Uddin</a>, who runs <a href="../#creative-work">The Pavilion Report</a> and helps creators with channel setup, SEO, and growth. <a href="https://www.fiverr.com/sami5d200" target="_blank" rel="noopener">Hire me on Fiverr →</a></p>
+  </div>
+
+  <a class="back-link" href="./">← Back to all posts</a>
+</article>
+</main>
+
+<footer class="site-footer">
+  © <span id="year"></span> Sami Uddin. <a href="../">Back to portfolio</a>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>
+/* Live YouTube numbers from stats.json; if it can't load, the numbers written in the page stay. */
+(function(){
+  var short=function(n){return n>=1e6?(Math.floor(n/1e5)/10).toFixed(1)+'M+':n>=1e3?Math.floor(n/1e3)+'K+':String(n);};
+  fetch('../stats.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():Promise.reject();}).then(function(d){
+    if(!d||!(d.views>0)||!(d.subs>0))return;
+    [].forEach.call(document.querySelectorAll('[data-live]'),function(el){
+      el.textContent=el.getAttribute('data-live')==='subs'?d.subs.toLocaleString('en-US'):short(d.views);
+    });
+  }).catch(function(){});
+})();
+</script>
+<script src="../nav.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d6bd5df94dcc4ceebc8a75e52034380b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
